@@ -1,0 +1,7 @@
+ TASKS:
+      1.Toggle Switch (Monthly/Yearly) ✅
+      2.Highlight Best Plan
+      3.Compare Plans
+      4.Dark Mode Toggle
+      5.Animated Transitions
+      6.Expandable Features
